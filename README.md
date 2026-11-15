@@ -245,7 +245,7 @@ MIT License - feel free to use for your own projects!
 
 ## 📧 Contact
 
-Created by [Your Name] - [GitHub Profile Link]
+Created by [Ayaan Shaheer] - [[GitHub Profile Link](https://github.com/AyaanShaheer)]
 
 ---
 
